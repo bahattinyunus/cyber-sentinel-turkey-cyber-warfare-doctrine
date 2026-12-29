@@ -1,6 +1,3 @@
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ﻿# 🛡️ CYBER SENTINEL: Ulusal Savunma Protokolü
 
 ![Cyber Sentinel Header](_ASSETS/header_main.png)
